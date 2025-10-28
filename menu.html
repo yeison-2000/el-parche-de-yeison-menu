@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El parche de yeison - Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.3em;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .menu-content {
+            padding: 50px 40px;
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            color: #f5576c;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #f093fb;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-item {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .item-image {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+
+        .item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .item-details {
+            padding: 20px;
+        }
+
+        .item-name {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .item-description {
+            color: #000000;
+            margin-bottom: 15px;
+            line-height: 1.5;
+            font-size: 0.95em;
+        }
+
+        .item-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .item-price {
+            font-size: 1.8em;
+            color: #f5576c;
+            font-weight: bold;
+        }
+
+        .order-btn {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.95em;
+            transition: transform 0.2s;
+        }
+
+        .order-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5em;
+            }
+            
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍖 El parche de yeison 🍖</h1>
+            <p>More than a meal, we offer you a gastronomic experience.</p>
+        </div>
+
+        <div class="menu-content">
+            <!-- Appetizers Section -->
+            <div class="section">
+                <h2 class="section-title">🥗 Appetizers</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400&h=300&fit=crop" alt="Bruschetta">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Bruschetta Trio</div>
+                            <div class="item-description">Three varieties of toasted bread topped with tomato-basil, mushroom-truffle, and roasted pepper</div>
+                            <div class="item-footer">
+                                <span class="item-price">$8.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=400&h=300&fit=crop" alt="Garlic Prawns">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Garlic Prawns</div>
+                            <div class="item-description">Succulent prawns sautéed in white wine, garlic, and fresh herbs with crusty bread</div>
+                            <div class="item-footer">
+                                <span class="item-price">$12.00</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=400&h=300&fit=crop" alt="Mediterranean Platter">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Mediterranean Platter</div>
+                            <div class="item-description">Hummus, baba ganoush, olives, feta cheese, and warm pita bread</div>
+                            <div class="item-footer">
+                                <span class="item-price">$10.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Dishes Section -->
+            <div class="section">
+                <h2 class="section-title">🍽️ Main Dishes</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop" alt="Seafood Linguine">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Seafood Linguine</div>
+                            <div class="item-description">Fresh pasta with mussels, clams, prawns, and calamari in a white wine tomato sauce</div>
+                            <div class="item-footer">
+                                <span class="item-price">$22.00</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=300&fit=crop" alt="Grilled Ribeye Steak">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Grilled Ribeye Steak</div>
+                            <div class="item-description">12oz prime ribeye with chimichurri sauce, roasted vegetables, and herb potatoes</div>
+                            <div class="item-footer">
+                                <span class="item-price">$28.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop" alt="Mediterranean Sea Bass">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Mediterranean Sea Bass</div>
+                            <div class="item-description">Whole grilled sea bass with lemon, olive oil, garlic, and seasonal vegetables</div>
+                            <div class="item-footer">
+                                <span class="item-price">$26.00</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400&h=300&fit=crop" alt="Herb-Roasted Chicken">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Herb-Roasted Chicken</div>
+                            <div class="item-description">Half chicken marinated in rosemary and thyme, served with roasted root vegetables</div>
+                            <div class="item-footer">
+                                <span class="item-price">$19.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" alt="Truffle Mushroom Pizza">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Truffle Mushroom Pizza</div>
+                            <div class="item-description">Wood-fired pizza with wild mushrooms, truffle oil, arugula, and parmesan</div>
+                            <div class="item-footer">
+                                <span class="item-price">$20.00</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts Section -->
+            <div class="section">
+                <h2 class="section-title">🍰 Desserts</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&h=300&fit=crop" alt="Crème Brûlée">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Crème Brûlée</div>
+                            <div class="item-description">Classic vanilla custard with caramelized sugar crust and fresh berries</div>
+                            <div class="item-footer">
+                                <span class="item-price">$8.00</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop" alt="Chocolate Lava Cake">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Chocolate Lava Cake</div>
+                            <div class="item-description">Warm chocolate cake with molten center, served with vanilla ice cream</div>
+                            <div class="item-footer">
+                                <span class="item-price">$9.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" alt="Tiramisu">
+                        </div>
+                        <div class="item-details">
+                            <div class="item-name">Tiramisu</div>
+                            <div class="item-description">Traditional Italian dessert with espresso-soaked ladyfingers and mascarpone cream</div>
+                            <div class="item-footer">
+                                <span class="item-price">$7.50</span>
+                                <button class="order-btn">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p> Yeison Morelo chavez </p>
+            <p> Email: ymorelochavez49@correo.unicordoba.edu.co</p>
+            <p style="margin-top: 15px;">Open Daily: 12:00 PM - 11:00 PM</p>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.order-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const itemName = this.closest('.menu-item').querySelector('.item-name').textContent;
+                this.textContent = 'Added! ✓';
+                this.style.background = '#4CAF50';
+                
+                setTimeout(() => {
+                    this.textContent = 'Add to Order';
+                    this.style.background = 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
